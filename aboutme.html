@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#1b1f22;
+    color:inherit;
+    margin:0;
+}
+
+.sub-menu{
+    background:#2c3136;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:999;
+}
+
+.sub-menu a{
+    text-decoration:none;
+    color:#e4e6eb;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.sub-menu a:hover{
+    color:#4caf50;
+}
+
+section{
+    padding:80px 40px;
+    border-bottom:1px solid #2c3136;
+}
+
+h1,h2{
+    color:#4caf50;
+    margin-bottom:25px;
+}
+
+.about-flex{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.about-text{
+    flex:1;
+    text-align:justify;
+}
+
+.about-image{
+    flex:1;
+    text-align:center;
+}
+
+.about-image img{
+    width:100%;
+    max-width:400px;
+    border-radius:20px;
+    box-shadow:0 0 15px rgba(0,0,0,0.4);
+}
+
+.calendar{
+    margin:auto;
+    width:100%;
+    max-width:400px;
+    background:#2c3136;
+    padding:20px;
+    border-radius:15px;
+}
+
+.calendar table{
+    width:100%;
+    text-align:center;
+    border-collapse:collapse;
+    color:#e4e6eb;
+}
+
+.calendar td{
+    padding:8px;
+    border:1px solid #1b1f22;
+}
+
+.birthday{
+    background:#4caf50;
+    color:white;
+    font-weight:bold;
+}
+
+.carousel-inner{
+    border-radius:18px;
+    overflow:hidden;
+}
+
+.carousel-item img{
+    height:450px;
+    object-fit:cover;
+}
+
+.carousel-caption{
+    background:rgba(0,0,0,0.55);
+    border-radius:10px;
+    padding:10px;
+}
+
+.skill-card{
+    border:none;
+    border-radius:18px;
+    overflow:hidden;
+    background:#2c3136;
+    color:#e4e6eb;
+    transition:0.3s;
+    height:100%;
+}
+
+.skill-card:hover{
+    transform:translateY(-8px);
+}
+
+.skill-card img{
+    height:220px;
+    object-fit:cover;
+}
+
+.skill-card h3{
+    color:#4caf50;
+    font-size:22px;
+}
+
+@media(max-width:768px){
+
+.about-flex{
+    flex-direction:column;
+}
+
+section{
+    padding:50px 20px;
+}
+
+.sub-menu a{
+    display:inline-block;
+    margin:8px;
+}
+
+.carousel-item img{
+    height:280px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <div class="logo-text">Ulep's Portfolio</div>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="aboutme.html">About Me</a>
+        <a href="projects.html">Projects</a>
+        <a href="contacts.html">Contact</a>
+    </nav>
+</header>
+
+<div class="sub-menu">
+    <a href="#Latest">Latest Updates</a>
+    <a href="#Birthday">Birthday</a>
+    <a href="#Educational">Educational</a>
+    <a href="#Skills">Skills</a>
+</div>
+
+<section id="Latest">
+<div class="about-flex">
+
+<div class="about-text">
+<h1>Who Am I</h1>
+
+<p style="color: whitesmoke;">
+I am an obedient son who values respect, honesty and responsibility in everything I do. 
+I strive to improve myself every day with confidence and determination, even when faced with challenges. 
+I believe that growth comes from learning from my mistakes and staying committed to becoming better.
+</p>
+
+<p style="color: whitesmoke;">
+I remain patient and focused, knowing that success takes time and effort. 
+I am motivated to prove something meaningful in the future, not only to others but also to myself.
+Through perseverance, discipline and a positive mindset, I am determined to achieve my goals.
+</p>
+
+</div>
+
+<div class="about-image">
+<img src="profile.jpg" alt="Profile">
+</div>
+
+</div>
+</section>
+
+<section id="Birthday">
+<h2>Birthday</h2>
+
+<div class="calendar">
+<h3 class="text-center text-light mb-3">August 2003</h3>
+
+<table>
+<tr>
+<td>Sun</td><td>Mon</td><td>Tue</td><td>Wed</td>
+<td>Thu</td><td>Fri</td><td>Sat</td>
+</tr>
+
+<tr>
+<td></td><td>1</td><td>2</td><td>3</td>
+<td>4</td><td>5</td><td>6</td>
+</tr>
+
+<tr>
+<td>7</td><td class="birthday">8</td><td>9</td><td>10</td>
+<td>11</td><td>12</td><td>13</td>
+</tr>
+
+<tr>
+<td>14</td><td>15</td><td>16</td><td>17</td>
+<td>18</td><td>19</td><td>20</td>
+</tr>
+
+<tr>
+<td>21</td><td>22</td><td>23</td><td>24</td>
+<td>25</td><td>26</td><td>27</td>
+</tr>
+
+<tr>
+<td>28</td><td>29</td><td>30</td><td>31</td>
+<td></td><td></td><td></td>
+</tr>
+
+</table>
+</div>
+</section>
+<h2>Educational Background</h2>
+<section id="Educational">
+<div class="container text-center">
+
+
+
+<div id="schoolCarousel" class="carousel slide carousel-fade mt-4" data-bs-ride="carousel">
+
+<div class="carousel-indicators">
+<button type="button" data-bs-target="#schoolCarousel" data-bs-slide-to="0" class="active"></button>
+<button type="button" data-bs-target="#schoolCarousel" data-bs-slide-to="1"></button>
+<button type="button" data-bs-target="#schoolCarousel" data-bs-slide-to="2"></button>
+</div>
+
+<div class="carousel-inner">
+
+<div class="carousel-item active">
+<a href="Elementary.html">
+<img src="elem.jpg" class="d-block w-100" alt="Elementary">
+</a>
+<div class="carousel-caption">
+<h5>Elementary</h5>
+</div>
+</div>
+
+<div class="carousel-item">
+<a href="Secondary.html">
+<img src="sec.jpg" class="d-block w-100" alt="High School">
+</a>
+<div class="carousel-caption">
+<h5>High School</h5>
+</div>
+</div>
+
+<div class="carousel-item">
+<a href="College.html">
+<img src="college.jpg" class="d-block w-100" alt="College">
+</a>
+<div class="carousel-caption">
+<h5>College</h5>
+</div>
+</div>
+
+</div>
+
+<button class="carousel-control-prev" type="button" data-bs-target="#schoolCarousel" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" type="button" data-bs-target="#schoolCarousel" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+
+</div>
+</div>
+</section>
+
+<section id="Skills">
+<h2>Skills</h2>
+
+<div class="container">
+<div class="row g-4">
+
+<div class="col-md-6 col-lg-3">
+<div class="card skill-card">
+<img src="skill1.jpg" class="card-img-top" alt="">
+<div class="card-body text-center">
+<h3>Basic Cooking</h3>
+<p>I can prepare simple meals and follow recipes.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+<div class="card skill-card">
+<img src="skill2.jpg" class="card-img-top" alt="">
+<div class="card-body text-center">
+<h3>Basic Repairs</h3>
+<p>I can handle minor household fixes.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+<div class="card skill-card">
+<img src="skill3.jpg" class="card-img-top" alt="">
+<div class="card-body text-center">
+<h3>Driving</h3>
+<p>I know how to drive responsibly.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-3">
+<div class="card skill-card">
+<img src="skill4.jpg" class="card-img-top" alt="">
+<div class="card-body text-center">
+<h3>Self-defense</h3>
+<p>Basic self-defense knowledge.</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
